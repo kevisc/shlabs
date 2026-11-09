@@ -880,7 +880,7 @@ PRODUCTS["metro185"] = vst(
     cat="MIDI step sequencer",
     claim="""A MIDI step sequencer based on the RYK M-185 and Roland System 100m.""",
     lead="""A MIDI effect. Place it on a MIDI track, route it into any instrument and drive it with eight steps.""",
-    shot=("/img/shots/metro185.jpg", "The Metro 185 plugin interface", 1280, 865),
+    shot=("/img/shots/metro185.jpg", "The Metro 185 plugin interface", 1280, 768),
     rows=[
         ("Step engine", "Eight steps",
          """Eight steps with sample-accurate MIDI generation, locked to the host transport. Per step: pitch, gate mode, pulse count (1–8), velocity, gate length, ratchets, slide, skip and two CC outputs."""),
@@ -891,9 +891,9 @@ PRODUCTS["metro185"] = vst(
         ("Play modes", "Direction &amp; chance",
          """Forward, reverse, ping-pong, random and brownian. Each has a "fixed" variant that always traverses all eight steps. Sequence length is 1–8."""),
         ("Host", "DAW integration",
-         """Full transport sync, every control automatable, right-click MIDI-learn on any parameter, state saved with the project, and a configurable MIDI output channel."""),
-        ("Patterns", "Save &amp; recall",
-         """Store and load full patterns to disk. Route the two per-step CC outputs to modulate other devices."""),
+         """Full transport sync: step 1 lands on the bar wherever playback starts. Every control is automatable. Stop, seek and bypass end every sounding note. Right-click any control to MIDI-learn it. The state is saved with the project, and the MIDI output channel is configurable."""),
+        ("Patterns", "Presets &amp; recall",
+         """Eleven factory presets in categories. Your own patterns are saved to disk and appear in the same menu. UNDO steps back through preset, pattern and INIT changes. Each step shows the note it plays. Route the two per-step CC outputs to modulate other devices."""),
     ],
 )
 
