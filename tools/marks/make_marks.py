@@ -469,8 +469,14 @@ def sheet(out):
     sh.save(out); print("wrote", out)
 
 
+# Marks this script draws but does not write to the site. Cadence keeps its chrome C (Kevin,
+# 2026-11-12): img/cadence.png and the app's Resources/cadence-icon.png are that picture.
+SITE_KEEPS_ITS_OWN = {"cadence"}
+
+
 def site():
     for slug, (name, fn) in ALL.items():
+        if slug in SITE_KEEPS_ITS_OWN: continue
         save(render(fn, 512, inset=False), os.path.join(SITE, "img", slug + ".png"))
 
 
