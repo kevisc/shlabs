@@ -94,6 +94,38 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">Helix</h3>
+      <p class="src__method">A transistor ladder low-pass with four poles. We added drift between the poles, saturation in each stage and noise in the feedback.</p>
+      <ul class="src__refs"><li>R. A. Moog, US Patent 3,475,623, 1969 (the circuit)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Metro 185</h3>
+      <p class="src__method">Eight stages, each with a pitch, a pulse count and a gate type.</p>
+      <ul class="src__refs"><li>RYK Modular M185 (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Skywave</h3>
+      <p class="src__method">Three delay characters: tape, bucket-brigade and clean digital, with a scatter reverb.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">The modules are our own code. They run in VCV Rack 2 and use its plugin SDK.</p>
+      <p class="mono dim">Moog, RYK and Intellijel are trademarks of their owners. We are not affiliated with them. &nbsp; <a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec" id="get">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -145,6 +177,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

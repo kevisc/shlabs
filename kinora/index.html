@@ -141,6 +141,53 @@
   </section>
   </div>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Kinora signal path">
+          <svg class="dw" viewBox="0 0 1200 330" width="1200" height="330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text class="dw-k" x="40" y="44">Listening</text><rect class="dw-b" x="40" y="58" width="160" height="60"/><text class="dw-t" x="50" y="77">Audio in</text><text class="dw-s" x="50" y="94">host, input or system</text><path class="dw-w" d="M200 88 H220"/><path class="dw-h" d="M218 84 L226 88 L218 92 Z"/><rect class="dw-b" x="226" y="58" width="160" height="60"/><text class="dw-t" x="236" y="92">FFT</text><path class="dw-w" d="M386 88 H407"/><path class="dw-h" d="M405 84 L413 88 L405 92 Z"/><rect class="dw-b" x="413" y="58" width="254" height="60"/><text class="dw-t" x="423" y="77">Band envelopes</text><text class="dw-s" x="423" y="94">level, bass, mid, high</text><path class="dw-w" d="M667 88 H687"/><path class="dw-h" d="M685 84 L693 88 L685 92 Z"/><rect class="dw-b" x="693" y="58" width="160" height="60"/><text class="dw-t" x="703" y="77">Onsets</text><text class="dw-s" x="703" y="94">kick, snare, hat</text><path class="dw-w" d="M853 88 H874"/><path class="dw-h" d="M872 84 L880 88 L872 92 Z"/><rect class="dw-b" x="880" y="58" width="254" height="60"/><text class="dw-t" x="890" y="77">Clock</text><text class="dw-s" x="890" y="94">Cadence, host or audio</text><text class="dw-k" x="40" y="168">Picture, on the GPU</text><rect class="dw-b" x="40" y="182" width="254" height="60"/><text class="dw-t" x="50" y="201">Scene</text><text class="dw-s" x="50" y="218">one GLSL program</text><path class="dw-w" d="M294 212 H314"/><path class="dw-h" d="M312 208 L320 212 L312 216 Z"/><rect class="dw-b" x="320" y="182" width="254" height="60"/><text class="dw-t" x="330" y="201">Effects</text><text class="dw-s" x="330" y="218">over every scene</text><path class="dw-w" d="M574 212 H594"/><path class="dw-h" d="M592 208 L600 212 L592 216 Z"/><rect class="dw-b" x="600" y="182" width="254" height="60"/><text class="dw-t" x="610" y="201">Master</text><text class="dw-s" x="610" y="218">brightness, flash limit</text><path class="dw-w" d="M854 212 H874"/><path class="dw-h" d="M872 208 L880 212 L872 216 Z"/><rect class="dw-b" x="880" y="182" width="254" height="60"/><text class="dw-t" x="890" y="201">Out</text><text class="dw-s" x="890" y="218">window, Syphon, H.264</text><path class="dw-m" d="M540 118 V134 H167 V174"/><path class="dw-h" d="M163 174 L167 182 L171 174 Z"/><path class="dw-w" d="M0 284 H1200"/><text class="dw-k" x="14" y="302">SHLabs</text><text class="dw-t" x="14" y="319">Switzerland</text><path class="dw-w" d="M240 284 V330"/><text class="dw-k" x="254" y="302">Kinora</text><text class="dw-t" x="254" y="319">Signal path</text><path class="dw-w" d="M680 284 V330"/><text class="dw-k" x="694" y="302">Drawing</text><text class="dw-t" x="694" y="319">SHL-KINORA-01</text><path class="dw-w" d="M880 284 V330"/><text class="dw-k" x="894" y="302">Revision</text><text class="dw-t" x="894" y="319">A</text><path class="dw-w" d="M1040 284 V330"/><text class="dw-k" x="1054" y="302">Sheet</text><text class="dw-t" x="1054" y="319">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Kinora, signal path. The listening path sets the numbers that the scenes draw with.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Scenes</h3>
+      <p class="src__method">Each scene is one GLSL program on the graphics card. Several draw known mathematics: the Mandelbrot, Julia and Burning Ship sets, strange attractors, and a slime-mould simulation.</p>
+      <ul class="src__refs"><li>J. Jones, <em>Characteristics of pattern formation and evolution in approximations of Physarum transport networks</em>, Artificial Life 16(2), 2010</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Listening</h3>
+      <p class="src__method">Envelopes for the level and three bands, and onset detectors for kick, snare and hat. With no clock, Kinora finds the beat in the audio.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">10</span>
+      <h3 class="src__stage">Syphon output<span class="src__note mono">Third-party code</span></h3>
+      <p class="src__method">Sends the picture to VJ software or a media server on macOS.</p>
+      <ul class="src__refs"><li>Syphon Framework, T. Butterworth and A. Marini (BSD licence)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">11</span>
+      <h3 class="src__stage">Phone remote<span class="src__note mono">Third-party code</span></h3>
+      <p class="src__method">The remote joins from a QR code on the screen.</p>
+      <ul class="src__refs"><li>QR Code generator library, Project Nayuki (MIT licence)</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">The engine, the scenes and the effects are our own code.</p>
+      <p class="body">Kinora is built on the JUCE framework and the libraries it includes. The full notices ship with the app.</p>
+      <p class="mono dim"><a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -187,6 +234,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

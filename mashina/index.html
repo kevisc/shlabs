@@ -119,6 +119,56 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">12</span>
+      <h3 class="src__stage">Drum voice</h3>
+      <p class="src__method">An analog-style drum voice with an 8-step sequencer.</p>
+      <ul class="src__refs"><li>Moog DFAM (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">13</span>
+      <h3 class="src__stage">Dual sequencer</h3>
+      <p class="src__method">Two step engines with per-step probability that mutate and lock.</p>
+      <ul class="src__refs"><li>Moog Labyrinth (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">14</span>
+      <h3 class="src__stage">Plate reverb</h3>
+      <p class="src__method">A plate reverb of allpass loops with modulation in the tank.</p>
+      <ul class="src__refs"><li>J. Dattorro, <em>Effect design, part 1: reverberator and other filters</em>, J. Audio Eng. Soc. 45(9), 1997</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">15</span>
+      <h3 class="src__stage">Polyphonic VCO</h3>
+      <p class="src__method">Band-limited saw and pulse by PolyBLEP.</p>
+      <ul class="src__refs"><li>V. V&auml;lim&auml;ki, J. Pekonen and J. Nam, <em>Perceptually informed synthesis of bandlimited classical waveforms using integrated polynomial interpolation</em>, J. Acoust. Soc. Am. 131(1), 2012</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">16</span>
+      <h3 class="src__stage">Subharmonic synth</h3>
+      <p class="src__method">Two oscillators, each with two integer-divided sub-oscillators, and two sequencers on separate clock divisions.</p>
+      <ul class="src__refs"><li>Moog Subharmonicon (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">17</span>
+      <h3 class="src__stage">Master clock</h3>
+      <p class="src__method">Eight outputs, each divided or multiplied from one tempo.</p>
+      <ul class="src__refs"><li>ALM Busy Circuits Pamela&rsquo;s Workout (the hardware reference)</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">The modules are our own code. They run in VCV Rack 2 and use its plugin SDK.</p>
+      <p class="mono dim">Moog and ALM Busy Circuits are trademarks of their owners. We are not affiliated with them. &nbsp; <a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec" id="get">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -166,6 +216,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

@@ -95,6 +95,47 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Contour signal path">
+          <svg class="dw" viewBox="0 0 1200 330" width="1200" height="330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text class="dw-k" x="40" y="44">Audio path</text><rect class="dw-b" x="40" y="58" width="160" height="60"/><text class="dw-t" x="50" y="92">In</text><path class="dw-w" d="M200 88 H220"/><path class="dw-h" d="M218 84 L226 88 L218 92 Z"/><rect class="dw-b" x="226" y="58" width="160" height="60"/><text class="dw-t" x="236" y="77">Filter</text><text class="dw-s" x="236" y="94">LP, HP or BP</text><path class="dw-w" d="M386 88 H407"/><path class="dw-h" d="M405 84 L413 88 L405 92 Z"/><rect class="dw-b" x="413" y="58" width="254" height="60"/><text class="dw-t" x="423" y="77">Band split</text><text class="dw-s" x="423" y="94">2 or 3 bands</text><path class="dw-w" d="M667 88 H687"/><path class="dw-h" d="M685 84 L693 88 L685 92 Z"/><rect class="dw-b" x="693" y="58" width="254" height="60"/><text class="dw-t" x="703" y="77">Volume and pan</text><text class="dw-s" x="703" y="94">per band</text><path class="dw-w" d="M947 88 H967"/><path class="dw-h" d="M965 84 L973 88 L965 92 Z"/><rect class="dw-b" x="973" y="58" width="160" height="60"/><text class="dw-t" x="983" y="92">Sum, out</text><text class="dw-k" x="40" y="168">Modulation</text><rect class="dw-b" x="40" y="182" width="254" height="60"/><text class="dw-t" x="50" y="201">Clock</text><text class="dw-s" x="50" y="218">host, free, MIDI, envelope</text><path class="dw-w" d="M294 212 H314"/><path class="dw-h" d="M312 208 L320 212 L312 216 Z"/><rect class="dw-b" x="320" y="182" width="254" height="60"/><text class="dw-t" x="330" y="201">4 curve LFOs</text><text class="dw-s" x="330" y="218">drawn shapes</text><path class="dw-w" d="M574 212 H594"/><path class="dw-h" d="M592 208 L600 212 L592 216 Z"/><rect class="dw-b" x="600" y="182" width="254" height="60"/><text class="dw-t" x="610" y="201">Depth, smoothing</text><text class="dw-s" x="610" y="218">phase, swing, offset</text><path class="dw-w" d="M854 212 H874"/><path class="dw-h" d="M872 208 L880 212 L872 216 Z"/><rect class="dw-b" x="880" y="182" width="254" height="60"/><text class="dw-t" x="890" y="201">MIDI CC out</text><text class="dw-s" x="890" y="218">one per LFO</text><path class="dw-m" d="M727 182 V134 H727 V126"/><path class="dw-h" d="M723 126 L727 118 L731 126 Z"/><path class="dw-w" d="M0 284 H1200"/><text class="dw-k" x="14" y="302">SHLabs</text><text class="dw-t" x="14" y="319">Switzerland</text><path class="dw-w" d="M240 284 V330"/><text class="dw-k" x="254" y="302">Contour</text><text class="dw-t" x="254" y="319">Signal path</text><path class="dw-w" d="M680 284 V330"/><text class="dw-k" x="694" y="302">Drawing</text><text class="dw-t" x="694" y="319">SHL-CONTOUR-01</text><path class="dw-w" d="M880 284 V330"/><text class="dw-k" x="894" y="302">Revision</text><text class="dw-t" x="894" y="319">A</text><path class="dw-w" d="M1040 284 V330"/><text class="dw-k" x="1054" y="302">Sheet</text><text class="dw-t" x="1054" y="319">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Contour, signal path. The four LFOs move the filter, the volume and the pan.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">Band split</h3>
+      <p class="src__method">Linkwitz-Riley crossovers. The bands sum back to the input, so a band with no modulation passes unchanged.</p>
+      <ul class="src__refs"><li>S. H. Linkwitz, <em>Active crossover networks for noncoincident drivers</em>, J. Audio Eng. Soc. 24(1), 1976</li><li>Third-party code: the crossover of the JUCE DSP module</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Filter</h3>
+      <p class="src__method">A state-variable filter with low-pass, high-pass and band-pass outputs.</p>
+      <ul class="src__refs"><li>V. Zavalishin, <em>The Art of VA Filter Design</em>, 2012</li><li>Third-party code: the state-variable filter of the JUCE DSP module</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Curves</h3>
+      <p class="src__method">Multi-point curves with bendable segments, read at the LFO's phase. The clock comes from the host tempo, a free rate, a MIDI note or an envelope follower on the input.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">The curves, the routing and the clock are our own code. The filter and the crossovers come from JUCE.</p>
+      <p class="body">Contour is built on the JUCE framework and the libraries it includes. The full notices ship with the plugin.</p>
+      <p class="mono dim"><a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -139,6 +180,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

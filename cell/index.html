@@ -95,6 +95,70 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Cell signal path">
+          <svg class="dw" viewBox="0 0 1200 572" width="1200" height="572" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <text class="dw-k" x="40" y="44">One voice (of eight)</text>
+  <rect class="dw-b" x="40" y="70" width="150" height="34"/><text class="dw-t" x="50" y="91">Osc A</text><text class="dw-s dw-e" x="182" y="91">4 waves</text><rect class="dw-b" x="40" y="116" width="150" height="34"/><text class="dw-t" x="50" y="137">Osc B</text><text class="dw-s dw-e" x="182" y="137">4 waves</text><rect class="dw-b" x="40" y="162" width="150" height="34"/><text class="dw-t" x="50" y="183">Sub</text><text class="dw-s dw-e" x="182" y="183">-1 or -2 oct</text><rect class="dw-b" x="40" y="208" width="150" height="34"/><text class="dw-t" x="50" y="229">Noise</text><text class="dw-s dw-e" x="182" y="229">white</text><path class="dw-w" d="M190 87 H212 V156"/><path class="dw-w" d="M190 133 H212 V156"/><path class="dw-w" d="M190 179 H212 V156"/><path class="dw-w" d="M190 225 H212 V156"/><path class="dw-w" d="M212 156 H229"/><circle class="dw-b" cx="242" cy="156" r="13"/><text class="dw-t dw-c" x="242" y="160">+</text><path class="dw-w" d="M255 156 H294"/><path class="dw-h" d="M292 152 L300 156 L292 160 Z"/><rect class="dw-b" x="300" y="132" width="130" height="48"/><text class="dw-t" x="310" y="151">Drive</text><text class="dw-s" x="310" y="168">tanh, antialiased</text><path class="dw-w" d="M430 156 H474"/><path class="dw-h" d="M472 152 L480 156 L472 160 Z"/><rect class="dw-b" x="480" y="112" width="220" height="88"/><text class="dw-t" x="490" y="131">Filter</text><text class="dw-s" x="490" y="148">state variable · 7 types</text><text class="dw-s" x="490" y="163">ladder · 4 poles</text><text class="dw-s" x="490" y="178">diode ladder · 4 poles</text><path class="dw-w" d="M700 156 H744"/><path class="dw-h" d="M742 152 L750 156 L742 160 Z"/><rect class="dw-b" x="750" y="132" width="110" height="48"/><text class="dw-t" x="760" y="160">Amp</text><path class="dw-w" d="M860 156 H904"/><path class="dw-h" d="M902 152 L910 156 L902 160 Z"/><rect class="dw-b" x="910" y="132" width="110" height="48"/><text class="dw-t" x="920" y="151">Pan</text><text class="dw-s" x="920" y="168">per voice</text><path class="dw-w" d="M1020 156 H1094"/><path class="dw-h" d="M1092 152 L1100 156 L1092 160 Z"/><circle class="dw-b" cx="1118" cy="156" r="18"/><text class="dw-t dw-c" x="1118" y="160">A</text><rect class="dw-b" x="480" y="262" width="220" height="34"/><text class="dw-t" x="490" y="283">Filter envelope</text><text class="dw-s dw-e" x="692" y="283">ADSR</text><rect class="dw-b" x="720" y="262" width="170" height="34"/><text class="dw-t" x="730" y="283">Amp envelope</text><text class="dw-s dw-e" x="882" y="283">ADSR</text><rect class="dw-b" x="40" y="300" width="150" height="34"/><text class="dw-t" x="50" y="321">LFO</text><rect class="dw-b" x="232" y="300" width="198" height="34"/><text class="dw-t" x="242" y="321">Mod matrix</text><text class="dw-s dw-e" x="422" y="321">4 slots</text><path class="dw-m" d="M590 262 V206"/><path class="dw-h" d="M586 208 L590 200 L594 208 Z"/><path class="dw-m" d="M805 262 V186"/><path class="dw-h" d="M801 188 L805 180 L809 188 Z"/><path class="dw-m" d="M190 317 H226"/><path class="dw-h" d="M224 313 L232 317 L224 321 Z"/><path class="dw-m" d="M430 317 H455 V225 H474"/><path class="dw-h" d="M472 221 L480 225 L472 229 Z"/><text class="dw-s" x="462" y="340">to pitch, PWM, level, pan, cutoff, resonance, LFO rate</text>
+  <text class="dw-k" x="40" y="392">The rack, after the voices</text>
+  <circle class="dw-b" cx="58" cy="446" r="18"/><text class="dw-t dw-c" x="58" y="450">A</text><path class="dw-w" d="M76 446 H114"/><path class="dw-h" d="M112 442 L120 446 L112 450 Z"/><rect class="dw-b" x="120" y="422" width="116" height="48"/><text class="dw-t" x="130" y="441">Drive</text><text class="dw-s" x="130" y="458">tanh, tone</text><path class="dw-w" d="M236 446 H264"/><path class="dw-h" d="M262 442 L270 446 L262 450 Z"/><rect class="dw-b" x="270" y="422" width="116" height="48"/><text class="dw-t" x="280" y="441">Chorus</text><text class="dw-s" x="280" y="458">2 delay lines</text><path class="dw-w" d="M386 446 H414"/><path class="dw-h" d="M412 442 L420 446 L412 450 Z"/><rect class="dw-b" x="420" y="422" width="116" height="48"/><text class="dw-t" x="430" y="441">Delay</text><text class="dw-s" x="430" y="458">ping-pong</text><path class="dw-w" d="M536 446 H564"/><path class="dw-h" d="M562 442 L570 446 L562 450 Z"/><rect class="dw-b" x="570" y="422" width="116" height="48"/><text class="dw-t" x="580" y="441">Reverb</text><text class="dw-s" x="580" y="458">8-line network</text><path class="dw-w" d="M686 446 H714"/><path class="dw-h" d="M712 442 L720 446 L712 450 Z"/><rect class="dw-b" x="720" y="422" width="116" height="48"/><text class="dw-t" x="730" y="441">DC block</text><text class="dw-s" x="730" y="458">always on</text><path class="dw-w" d="M836 446 H864"/><path class="dw-h" d="M862 442 L870 446 L862 450 Z"/><rect class="dw-b" x="870" y="422" width="116" height="48"/><text class="dw-t" x="880" y="441">Soft clip</text><text class="dw-s" x="880" y="458">always on</text><path class="dw-w" d="M986 446 H1014"/><path class="dw-h" d="M1012 442 L1020 446 L1012 450 Z"/><text class="dw-t" x="1026" y="450">Out L / R</text><text class="dw-s" x="120" y="496">Drive, chorus, delay and reverb each cost no CPU when off.</text>
+<path class="dw-w" d="M0 526 H1200"/><text class="dw-k" x="14" y="544">SHLabs</text><text class="dw-t" x="14" y="561">Switzerland</text><path class="dw-w" d="M240 526 V572"/><text class="dw-k" x="254" y="544">Cell</text><text class="dw-t" x="254" y="561">Signal path</text><path class="dw-w" d="M680 526 V572"/><text class="dw-k" x="694" y="544">Drawing</text><text class="dw-t" x="694" y="561">SHL-CELL-01</text><path class="dw-w" d="M880 526 V572"/><text class="dw-k" x="894" y="544">Revision</text><text class="dw-t" x="894" y="561">A</text><path class="dw-w" d="M1040 526 V572"/><text class="dw-k" x="1054" y="544">Sheet</text><text class="dw-t" x="1054" y="561">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Cell, signal path. The stages in the order the code runs them. Dashed lines carry modulation.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">Oscillators</h3>
+      <p class="src__method">PolyBLEP. A polynomial correction at each step of the saw and the pulse removes most of the aliasing, with no oversampling. The triangle is the leaky integral of a band-limited square.</p>
+      <ul class="src__refs"><li>V. V&auml;lim&auml;ki, J. Pekonen and J. Nam, <em>Perceptually informed synthesis of bandlimited classical waveforms using integrated polynomial interpolation</em>, J. Acoust. Soc. Am. 131(1), 2012</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Drive<span class="src__note mono">From 0.2</span></h3>
+      <p class="src__method">Antiderivative antialiasing, first order. The output is the average of tanh between two samples, so a hard-driven high note does not fold back into the audible band.</p>
+      <ul class="src__refs"><li>J. Parker, V. Zavalishin and E. Le Bivic, <em>Reducing the aliasing of nonlinear waveshaping using continuous-time convolution</em>, DAFx-16, 2016</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Filter<span class="src__note mono">Seven types</span></h3>
+      <p class="src__method">A state-variable filter with trapezoidal integration: low-pass and high-pass at 12 and 24 dB per octave, band-pass, notch and peak. It is stable at every cutoff and resonance.</p>
+      <ul class="src__refs"><li>A. Simper, <em>Solving the continuous SVF equations using trapezoidal integration and equivalent currents</em>, Cytomic, 2013</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">10</span>
+      <h3 class="src__stage">Ladder<span class="src__note mono">From 0.2</span></h3>
+      <p class="src__method">The transistor ladder: four equal one-pole stages with feedback from the last to the first, 24 dB per octave. The feedback is solved inside the sample and the saturation sits inside the loop. It self-oscillates at the cutoff.</p>
+      <ul class="src__refs"><li>R. A. Moog, US Patent 3,475,623, 1969 (the circuit)</li><li>A. Huovilainen, <em>Non-linear digital implementation of the Moog ladder filter</em>, DAFx-04, 2004</li><li>V. Zavalishin, <em>The Art of VA Filter Design</em>, 2012</li><li>S. D&rsquo;Angelo and V. V&auml;lim&auml;ki, <em>Generalized Moog ladder filter, part II</em>, IEEE/ACM Trans. Audio, Speech, Lang. Process. 22(12), 2014</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">11</span>
+      <h3 class="src__stage">Diode ladder<span class="src__note mono">From 0.2</span></h3>
+      <p class="src__method">Four stages that load each other, as in the filter of the Roland TB-303. The poles are spread, so the slope near the cutoff is gentler than 24 dB per octave. The cutoff is scaled so the resonant peak is where the knob says.</p>
+      <ul class="src__refs"><li>V. Zavalishin, <em>The Art of VA Filter Design</em>, 2012</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">12</span>
+      <h3 class="src__stage">Reverb<span class="src__note mono">From 0.2</span></h3>
+      <p class="src__method">A feedback delay network. Four allpass filters per side diffuse the input. Eight delay lines of unequal length feed each other through a Householder matrix, which neither adds nor loses energy.</p>
+      <ul class="src__refs"><li>J.-M. Jot and A. Chaigne, <em>Digital delay networks for designing artificial reverberators</em>, AES 90th Convention, 1991</li><li>G. Luff, <em>Let&rsquo;s write a reverb</em>, Signalsmith Audio, 2021</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">Every stage above is our own code, written from the papers listed. We ported no code from other projects. The chorus and the delay are standard delay-line designs with no single source.</p>
+      <p class="body">Cell is built on the JUCE framework and the libraries it includes. The panel is set in Inter and JetBrains Mono (SIL Open Font License 1.1). The full notices ship with the plugin.</p>
+      <p class="mono dim">Moog and Roland are trademarks of their owners. We are not affiliated with them. &nbsp; <a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -139,6 +203,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

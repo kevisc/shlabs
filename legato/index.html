@@ -95,6 +95,59 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Legato signal path">
+          <svg class="dw" viewBox="0 0 1200 330" width="1200" height="330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text class="dw-k" x="40" y="44">Audio path</text><rect class="dw-b" x="40" y="58" width="160" height="60"/><text class="dw-t" x="50" y="77">In</text><text class="dw-s" x="50" y="94">L / R or mid / side</text><path class="dw-w" d="M200 88 H220"/><path class="dw-h" d="M218 84 L226 88 L218 92 Z"/><rect class="dw-b" x="226" y="58" width="160" height="60"/><text class="dw-t" x="236" y="77">Lookahead</text><text class="dw-s" x="236" y="94">2 ms, optional</text><path class="dw-w" d="M386 88 H407"/><path class="dw-h" d="M405 84 L413 88 L405 92 Z"/><rect class="dw-b" x="413" y="58" width="160" height="60"/><text class="dw-t" x="423" y="77">Gain</text><text class="dw-s" x="423" y="94">one per channel</text><path class="dw-w" d="M573 88 H594"/><path class="dw-h" d="M592 84 L600 88 L592 92 Z"/><rect class="dw-b" x="600" y="58" width="160" height="60"/><text class="dw-t" x="610" y="77">Mix</text><text class="dw-s" x="610" y="94">dry / wet</text><path class="dw-w" d="M760 88 H780"/><path class="dw-h" d="M778 84 L786 88 L778 92 Z"/><rect class="dw-b" x="786" y="58" width="160" height="60"/><text class="dw-t" x="796" y="77">Colour</text><text class="dw-s" x="796" y="94">tanh above a knee</text><path class="dw-w" d="M946 88 H967"/><path class="dw-h" d="M965 84 L973 88 L965 92 Z"/><rect class="dw-b" x="973" y="58" width="160" height="60"/><text class="dw-t" x="983" y="77">Out</text><text class="dw-s" x="983" y="94">output trim</text><text class="dw-k" x="40" y="168">Detector</text><rect class="dw-b" x="40" y="182" width="160" height="60"/><text class="dw-t" x="50" y="201">Sidechain HP</text><text class="dw-s" x="50" y="218">12 dB per octave</text><path class="dw-w" d="M200 212 H220"/><path class="dw-h" d="M218 208 L226 212 L218 216 Z"/><rect class="dw-b" x="226" y="182" width="160" height="60"/><text class="dw-t" x="236" y="201">Level</text><text class="dw-s" x="236" y="218">peak or RMS</text><path class="dw-w" d="M386 212 H407"/><path class="dw-h" d="M405 208 L413 212 L405 216 Z"/><rect class="dw-b" x="413" y="182" width="160" height="60"/><text class="dw-t" x="423" y="201">Stereo link</text><text class="dw-s" x="423" y="218">0 to 100 %</text><path class="dw-w" d="M573 212 H594"/><path class="dw-h" d="M592 208 L600 212 L592 216 Z"/><rect class="dw-b" x="600" y="182" width="160" height="60"/><text class="dw-t" x="610" y="201">Gain computer</text><text class="dw-s" x="610" y="218">soft knee</text><path class="dw-w" d="M760 212 H780"/><path class="dw-h" d="M778 208 L786 212 L778 216 Z"/><rect class="dw-b" x="786" y="182" width="160" height="60"/><text class="dw-t" x="796" y="201">Ballistics</text><text class="dw-s" x="796" y="218">attack, release, auto</text><path class="dw-m" d="M120 118 V134 H120 V174"/><path class="dw-h" d="M116 174 L120 182 L124 174 Z"/><path class="dw-m" d="M866 182 V134 H493 V126"/><path class="dw-h" d="M489 126 L493 118 L497 126 Z"/><path class="dw-w" d="M0 284 H1200"/><text class="dw-k" x="14" y="302">SHLabs</text><text class="dw-t" x="14" y="319">Switzerland</text><path class="dw-w" d="M240 284 V330"/><text class="dw-k" x="254" y="302">Legato</text><text class="dw-t" x="254" y="319">Signal path</text><path class="dw-w" d="M680 284 V330"/><text class="dw-k" x="694" y="302">Drawing</text><text class="dw-t" x="694" y="319">SHL-LEGATO-01</text><path class="dw-w" d="M880 284 V330"/><text class="dw-k" x="894" y="302">Revision</text><text class="dw-t" x="894" y="319">A</text><path class="dw-w" d="M1040 284 V330"/><text class="dw-k" x="1054" y="302">Sheet</text><text class="dw-t" x="1054" y="319">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Legato, signal path. The detector reads the input and sets the gain. Dashed lines carry control.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">Topology</h3>
+      <p class="src__method">Feed-forward. The detector reads the input, and one gain stage per channel applies the reduction. The stepped ratio, attack and release values follow the SSL G-series bus compressor.</p>
+      <ul class="src__refs"><li>Solid State Logic G-series bus compressor (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Gain computer</h3>
+      <p class="src__method">A static curve with a soft knee turns the level into a gain reduction. This is the standard form for a digital compressor.</p>
+      <ul class="src__refs"><li>D. Giannoulis, M. Massberg and J. D. Reiss, <em>Digital dynamic range compressor design: a tutorial and analysis</em>, J. Audio Eng. Soc. 60(6), 2012</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Auto release</h3>
+      <p class="src__method">The release time depends on the programme. A brief peak recovers fast. Deep, sustained reduction recovers slowly.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">10</span>
+      <h3 class="src__stage">Sidechain high-pass</h3>
+      <p class="src__method">A 12 dB per octave state-variable filter on the detector, so kick and bass do not pull the whole bus down.</p>
+      <ul class="src__refs"><li>V. Zavalishin, <em>The Art of VA Filter Design</em>, 2012</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">11</span>
+      <h3 class="src__stage">Colour</h3>
+      <p class="src__method">A tanh curve bends the signal only above a knee, into a fixed ceiling of 0 dBFS. DRIVE lowers the knee. Below the knee the signal is untouched.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">Every stage is our own code. The same engine is the master compressor in <a class="link" href="/cadence/">Cadence</a>.</p>
+      <p class="body">Legato is built on the JUCE framework and the libraries it includes. The full notices ship with the plugin.</p>
+      <p class="mono dim">SSL and Solid State Logic are trademarks of their owners. We are not affiliated with them. &nbsp; <a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -139,6 +192,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

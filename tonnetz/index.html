@@ -95,6 +95,47 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Tonnetz MIDI path">
+          <svg class="dw" viewBox="0 0 1200 330" width="1200" height="330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text class="dw-k" x="40" y="44">Harmony</text><rect class="dw-b" x="40" y="58" width="254" height="60"/><text class="dw-t" x="50" y="77">Key and scale</text><text class="dw-s" x="50" y="94">live, can modulate</text><path class="dw-w" d="M294 88 H314"/><path class="dw-h" d="M312 84 L320 88 L312 92 Z"/><rect class="dw-b" x="320" y="58" width="254" height="60"/><text class="dw-t" x="330" y="77">Degree</text><text class="dw-s" x="330" y="94">lattice, or 16-step progression</text><path class="dw-w" d="M574 88 H594"/><path class="dw-h" d="M592 84 L600 88 L592 92 Z"/><rect class="dw-b" x="600" y="58" width="254" height="60"/><text class="dw-t" x="610" y="77">Chord stack</text><text class="dw-s" x="610" y="94">root, 3, 5, 7, 9, 11, 13</text><text class="dw-k" x="40" y="168">Parts, each on its own MIDI channel</text><rect class="dw-b" x="40" y="182" width="254" height="60"/><text class="dw-t" x="50" y="201">3 quantizers</text><text class="dw-s" x="50" y="218">snap played notes</text><rect class="dw-b" x="320" y="182" width="254" height="60"/><text class="dw-t" x="330" y="201">Chords</text><text class="dw-s" x="330" y="218">voice leading, spread</text><rect class="dw-b" x="600" y="182" width="160" height="60"/><text class="dw-t" x="610" y="201">Arpeggio</text><text class="dw-s" x="610" y="218">8 patterns</text><rect class="dw-b" x="786" y="182" width="160" height="60"/><text class="dw-t" x="796" y="216">Bass, drone</text><rect class="dw-b" x="973" y="182" width="160" height="60"/><text class="dw-t" x="983" y="216">MIDI out</text><path class="dw-m" d="M727 118 V134 H727 V174"/><path class="dw-h" d="M723 174 L727 182 L731 174 Z"/><path class="dw-w" d="M0 284 H1200"/><text class="dw-k" x="14" y="302">SHLabs</text><text class="dw-t" x="14" y="319">Switzerland</text><path class="dw-w" d="M240 284 V330"/><text class="dw-k" x="254" y="302">Tonnetz</text><text class="dw-t" x="254" y="319">MIDI path</text><path class="dw-w" d="M680 284 V330"/><text class="dw-k" x="694" y="302">Drawing</text><text class="dw-t" x="694" y="319">SHL-TONNETZ-01</text><path class="dw-w" d="M880 284 V330"/><text class="dw-k" x="894" y="302">Revision</text><text class="dw-t" x="894" y="319">A</text><path class="dw-w" d="M1040 284 V330"/><text class="dw-k" x="1054" y="302">Sheet</text><text class="dw-t" x="1054" y="319">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Tonnetz, MIDI path. One harmony feeds every part. It makes no sound of its own.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">The lattice</h3>
+      <p class="src__method">A triad is a triangle on the Tonnetz. The moves P, L and R each step to a neighbour triangle and change one note. Click a triangle, and every part follows.</p>
+      <ul class="src__refs"><li>L. Euler, <em>Tentamen novae theoriae musicae</em>, 1739 (the Tonnetz)</li><li>R. Cohn, <em>Neo-Riemannian operations, parsimonious trichords, and their Tonnetz representations</em>, J. Music Theory 41(1), 1997</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">One harmony for all parts</h3>
+      <p class="src__method">Key, scale and degree form one shared harmony. Quantizers, chords, arpeggio, bass and drone all read from it. This follows the idea of the ACL Sinfonion.</p>
+      <ul class="src__refs"><li>ACL Sinfonion (the hardware reference)</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Voice leading</h3>
+      <p class="src__method">A new chord takes the voicing with the least motion in semitones from the chord before it.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">The harmony engine is our own code and has no dependency on the plugin framework.</p>
+      <p class="body">Tonnetz is built on the JUCE framework and the libraries it includes. The full notices ship with the plugin.</p>
+      <p class="mono dim">ACL are trademarks of their owners. We are not affiliated with them. &nbsp; <a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -139,6 +180,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>

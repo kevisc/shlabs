@@ -95,6 +95,53 @@
     </div>
   </section>
 
+  <section class="sec" id="sources">
+    <div class="group__head group__head--first">
+      <h2 class="mono">Signal path and sources</h2>
+      <span class="mono dim-2">What each stage follows</span>
+    </div>
+    <div class="band band--draw pad">
+      <figure class="fig">
+        <div class="plate plate--draw" role="img" aria-label="Drawing of the Lacuna signal path">
+          <svg class="dw" viewBox="0 0 1200 330" width="1200" height="330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text class="dw-k" x="40" y="44">Audio path</text><rect class="dw-b" x="40" y="58" width="160" height="60"/><text class="dw-t" x="50" y="92">In</text><path class="dw-w" d="M200 88 H220"/><path class="dw-h" d="M218 84 L226 88 L218 92 Z"/><rect class="dw-b" x="226" y="58" width="160" height="60"/><text class="dw-t" x="236" y="77">Excitation</text><text class="dw-s" x="236" y="94">one-pole filter, TONE</text><path class="dw-w" d="M386 88 H407"/><path class="dw-h" d="M405 84 L413 88 L405 92 Z"/><rect class="dw-b" x="413" y="58" width="254" height="60"/><text class="dw-t" x="423" y="77">6 resonators</text><text class="dw-s" x="423" y="94">tuned to a chord</text><path class="dw-w" d="M667 88 H687"/><path class="dw-h" d="M685 84 L693 88 L685 92 Z"/><rect class="dw-b" x="693" y="58" width="160" height="60"/><text class="dw-t" x="703" y="77">Voice gates</text><text class="dw-s" x="703" y="94">gap, ripple</text><path class="dw-w" d="M853 88 H874"/><path class="dw-h" d="M872 84 L880 88 L872 92 Z"/><rect class="dw-b" x="880" y="58" width="160" height="60"/><text class="dw-t" x="890" y="77">Width, limit</text><text class="dw-s" x="890" y="94">tanh</text><path class="dw-w" d="M1040 88 H1060"/><path class="dw-h" d="M1058 84 L1066 88 L1058 92 Z"/><rect class="dw-b" x="1066" y="58" width="67" height="60"/><text class="dw-t" x="1076" y="92">Mix</text><text class="dw-k" x="40" y="168">Control</text><rect class="dw-b" x="40" y="182" width="160" height="60"/><text class="dw-t" x="50" y="201">Envelope</text><text class="dw-s" x="50" y="218">follows the input</text><path class="dw-w" d="M200 212 H220"/><path class="dw-h" d="M218 208 L226 212 L218 216 Z"/><rect class="dw-b" x="226" y="182" width="160" height="60"/><text class="dw-t" x="236" y="201">Onset</text><text class="dw-s" x="236" y="218">detects a hit</text><path class="dw-w" d="M386 212 H407"/><path class="dw-h" d="M405 208 L413 212 L405 216 Z"/><rect class="dw-b" x="413" y="182" width="254" height="60"/><text class="dw-t" x="423" y="201">Gap and Bloom</text><text class="dw-s" x="423" y="218">duck, then return</text><path class="dw-w" d="M667 212 H687"/><path class="dw-h" d="M685 208 L693 212 L685 216 Z"/><rect class="dw-b" x="693" y="182" width="160" height="60"/><text class="dw-t" x="703" y="201">Ripple</text><text class="dw-s" x="703" y="218">host tempo</text><rect class="dw-b" x="880" y="182" width="254" height="60"/><text class="dw-t" x="890" y="201">Key follow</text><text class="dw-s" x="890" y="218">from Cadence</text><path class="dw-m" d="M773 182 V134 H773 V126"/><path class="dw-h" d="M769 126 L773 118 L777 126 Z"/><path class="dw-m" d="M1007 182 V134 H540 V126"/><path class="dw-h" d="M536 126 L540 118 L544 126 Z"/><path class="dw-w" d="M0 284 H1200"/><text class="dw-k" x="14" y="302">SHLabs</text><text class="dw-t" x="14" y="319">Switzerland</text><path class="dw-w" d="M240 284 V330"/><text class="dw-k" x="254" y="302">Lacuna</text><text class="dw-t" x="254" y="319">Signal path</text><path class="dw-w" d="M680 284 V330"/><text class="dw-k" x="694" y="302">Drawing</text><text class="dw-t" x="694" y="319">SHL-LACUNA-01</text><path class="dw-w" d="M880 284 V330"/><text class="dw-k" x="894" y="302">Revision</text><text class="dw-t" x="894" y="319">A</text><path class="dw-w" d="M1040 284 V330"/><text class="dw-k" x="1054" y="302">Sheet</text><text class="dw-t" x="1054" y="319">1 of 1</text></svg>
+        </div>
+        <figcaption class="mono">Lacuna, signal path. The input excites the resonators. The control path decides when they are heard.</figcaption>
+      </figure>
+    </div>
+    <div class="src src--head mono">
+      <span></span><span>Stage</span><span>Method</span><span>Reference</span>
+    </div>
+    <div class="src">
+      <span class="row__no">07</span>
+      <h3 class="src__stage">Resonators</h3>
+      <p class="src__method">Each voice is a rotating phasor that decays: one complex pole. Its pitch and its decay time are set directly, and it stays stable when they move. A ceiling on its radius bounds the build-up and keeps the phase.</p>
+      <ul class="src__refs"><li>M. Mathews and J. O. Smith, <em>Methods for synthesizing very high Q parametrically well behaved two pole filters</em>, SMAC, 2003</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">08</span>
+      <h3 class="src__stage">Chords</h3>
+      <p class="src__method">Six pitches from one root: fifths, minor ninth, major ninth, suspended, or the harmonic series. Upper voices decay sooner at dark settings.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">09</span>
+      <h3 class="src__stage">Gap and Bloom</h3>
+      <p class="src__method">An envelope follower pulls the resonators down while the source is loud. Bloom sets how fast they return, from 20 ms to 1.2 s.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="src">
+      <span class="row__no">10</span>
+      <h3 class="src__stage">Key follow</h3>
+      <p class="src__method">Lacuna reads the key that Cadence publishes on the same computer. A key older than 2.5 seconds counts as gone, and the last key holds.</p>
+      <ul class="src__refs"><li>SHLabs design</li></ul>
+    </div>
+    <div class="blk pad">
+      <p class="body">Every stage is our own code. There is no oscillator and no noise source in the path: silence in gives silence out.</p>
+      <p class="body">Lacuna is built on the JUCE framework and the libraries it includes. The full notices ship with the plugin.</p>
+      <p class="mono dim"><a class="link" href="/method/">How we build</a></p>
+    </div>
+  </section>
+
   <section class="sec">
     <div class="group__head group__head--first">
       <h2 class="mono">Get it</h2>
@@ -139,6 +186,7 @@
       <div class="foot__col">
         <span class="mono">Studio</span>
         <a href="/about/">About SHLabs</a>
+        <a href="/method/">How we build</a>
         <a href="mailto:shlabs.contact@gmail.com">Contact</a>
         <a href="/donate/">Support the studio</a>
         <a href="https://github.com/shlabs-audio" rel="noopener">GitHub</a>
